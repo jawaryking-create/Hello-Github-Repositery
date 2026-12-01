@@ -1,0 +1,13 @@
+IComeToPEH — Admin access
+
+1) Open the project folder in VS Code and copy .env.example to .env.
+2) Set BOOTSTRAP_ADMIN_EMAIL to jawaryking@gmail.com. Choose a NEW private password (12+ characters); do not use a password shared in chat.
+3) Set a unique SECRET_KEY and DELETE_CONFIRMATION_CODE in .env.
+4) PowerShell: py -m venv .venv; .\.venv\Scripts\Activate.ps1; pip install -r requirements.txt
+5) Run py reset_admin.py and enter the administrator email and new password when prompted. This makes the account an administrator in the database.
+6) Start: py backend\python\server.py
+7) Browse to http://127.0.0.1:5000/login.html and sign in.
+8) In the left sidebar select Admin Panel, then click Verify Admin Account.
+
+Admin panel contains user directory/search, user/course/question counts, course management and protected admin operations.
+Never upload .env or share its contents. A public deployment needs HTTPS, persistent database/storage, and secrets configured in the host dashboard.
